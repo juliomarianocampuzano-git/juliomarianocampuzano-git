@@ -65,9 +65,9 @@ I'm also a **Martillero y Corredor Público e Inmobiliario** (Auctioneer & Real 
 | [Habitar](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/sitios/habitar-propiedades/) | Real estate demo site: listings with filters and an installment calculator. | HTML, JavaScript |
 | [Kestrel](https://kestrel-showcase.pages.dev) | Public demo of an AI governance workspace (AI Act + GDPR evidence), fictional data. | Next.js, TypeScript |
 
-### New: 10 business tools (demo with video)
+### New: business tools and demos (with video)
 
-Working demos with sample data. Each card has a video walkthrough; the code is private.
+Working demos with sample data. Each card has a video walkthrough; the code stays private.
 
 | Project | What it does |
 | --- | --- |
@@ -81,6 +81,13 @@ Working demos with sample data. Each card has a video walkthrough; the code is p
 | [Mesa de Ayuda](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-mesa-de-ayuda) | Help desk with tickets, response-time targets and a knowledge base. |
 | [Planificación de Labores](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-planificacion-de-labores) | Digital field notebook: tasks per plot, inputs and cost per hectare. |
 | [Seguimiento de Operaciones](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-seguimiento-de-operaciones) | Document control for real estate sales and rentals, from booking to signing. |
+| [AI GoldRush Builder](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-ai-goldrush-builder) | Pick an industry and a problem; it drafts the full commercial proposal: AI instructions, prototype, pricing and automation flow. |
+| [Cimbra](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-cimbra) | Turns raw notes into a report, quote, pipeline or matrix you can review, copy or print. |
+| [Lead qualifier for coaches](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-calificador-de-leads) | Scores each application in seconds and routes it to the right next step (demo). |
+| [Hotel content approval room](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-sala-de-prensa-hotelera) | Brand traffic light plus one-click approval by email for hotel groups (demo). |
+| [Comment-to-consultation funnel](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-embudo-comentario-cita) | DM simulator and funnel calculator for aesthetic clinics (demo). |
+| [AI glossary for clinics](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-glosario-clinica) | Interactive glossary of 35 AI terms explained for a clinic (demo). |
+| [Message reviewer](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-revisor-de-mensajes) | Checks an outreach message before sending: generic wording, overpromising, channel rules (demo). |
 
 More: [61 projects with demo](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/en/) and [20 business websites, one per industry](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/sitios/). The code of my site is in [Portfolio](https://github.com/juliomarianocampuzano-git/Portfolio-Julio-Mariano-Campuzano).
 
