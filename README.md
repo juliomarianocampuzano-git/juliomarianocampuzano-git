@@ -65,6 +65,23 @@ I'm also a **Martillero y Corredor Público e Inmobiliario** (Auctioneer & Real 
 | [Habitar](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/sitios/habitar-propiedades/) | Real estate demo site: listings with filters and an installment calculator. | HTML, JavaScript |
 | [Kestrel](https://kestrel-showcase.pages.dev) | Public demo of an AI governance workspace (AI Act + GDPR evidence), fictional data. | Next.js, TypeScript |
 
+### New: 10 business tools (demo with video)
+
+Working demos with sample data. Each card has a video walkthrough; the code is private.
+
+| Project | What it does |
+| --- | --- |
+| [Agenda de Pacientes](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-agenda-de-pacientes) | Appointment book for clinics that keeps patient data private: reception mode, consent-based reminders, anonymized exports. |
+| [Alta de Empleados](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-alta-de-empleados) | Employee onboarding with a legal checklist, due dates and early alerts (Argentina). |
+| [Calificación de Prospectos](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-calificacion-de-prospectos) | Cleans a lead list, removes duplicates and scores who to call first, respecting opt-outs. |
+| [Conciliación de Cuentas](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-conciliacion-de-cuentas) | Matches bank statements against invoices and payment orders and shows what is missing. |
+| [Control de Stock](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-control-de-stock) | Multi-warehouse inventory with reorder alerts, transfers and purchase orders. |
+| [Documentación Normativa](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-documentacion-normativa) | Compliance checklist by country (Argentina, Italy/EU) with a due-date traffic light. |
+| [Gestión de Importaciones](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-gestion-de-importaciones) | Import tracking from Paraguay to Argentina or Italy/EU: documents, real costs and margin. |
+| [Mesa de Ayuda](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-mesa-de-ayuda) | Help desk with tickets, response-time targets and a knowledge base. |
+| [Planificación de Labores](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-planificacion-de-labores) | Digital field notebook: tasks per plot, inputs and cost per hectare. |
+| [Seguimiento de Operaciones](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-seguimiento-de-operaciones) | Document control for real estate sales and rentals, from booking to signing. |
+
 More: [61 projects with demo](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/en/) and [20 business websites, one per industry](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/sitios/). The code of my site is in [Portfolio](https://github.com/juliomarianocampuzano-git/Portfolio-Julio-Mariano-Campuzano).
 
 ## Skills
