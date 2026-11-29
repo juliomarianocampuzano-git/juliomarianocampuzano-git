@@ -17,6 +17,10 @@ Italy · Argentina (Open to remote) · Argentine & Italian (EU) citizen · ES ·
 
 ---
 
+<!--OPEN-TO-WORK:START-->
+> **Open to work · Abierto a propuestas.** I'm looking for a role where I can automate real processes and apply AI with proper controls: automation, data and AI-assisted tooling. Italy / Argentina, remote friendly. Message me on [LinkedIn](https://www.linkedin.com/in/juliomcampuzano) or by [email](mailto:juliomarianocampuzano@gmail.com).
+<!--OPEN-TO-WORK:END-->
+
 ## About me
 
 I spent 8 years checking public spending at the Tribunal de Cuentas de Misiones and many years doing the books at my family's accounting firm. That's where I learned to look for the error in every spreadsheet.
@@ -40,6 +44,21 @@ I'm also a **Martillero y Corredor Público e Inmobiliario** (Auctioneer & Real 
 - **New Line, Italy** (Logistics Data Analyst, 2023-2024): I analyzed purchases, best sellers and stockouts. Management bought more of what sold and less of what didn't, and sales went up.
 - **Casa Amin, Paraguay** (freelance, 2024-present): I built an n8n workflow that keeps stock and products in sync with Supabase for a catalog of 3,400+ products, and automated the product photo downloads to complete the catalog.
 - **Family accounting firm**: purchase and expense invoices, accruals, bank and credit card reconciliations. I built *Desglosador Contable*, a tool to break down accounting entries.
+
+<!--FLAGSHIP:START-->
+### Flagship projects (video walkthroughs)
+
+Automation and AI tools that already work. Each one has a short video; the code stays private.
+
+| Project | What it does |
+| --- | --- |
+| [ZEIN](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-zein) | Assistant for public accountants: bank statements to journal entries, reconciliation, VAT, inflation adjustment and closing controls. |
+| [FlowForge](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-flowforge) | Automation orchestrator: retries, conditions, local AI classification and a step-by-step trace of every run. |
+| [Atendia](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-atendia) | Customer-care assistant on a knowledge base that hands over to a person, with a summary, when it isn't sure. |
+| [Reportero](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-reportero) | Turns a sales or expenses sheet into an executive report: what changed, who explains it, what to expect next month. |
+| [DocuLector](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-doculector) | Reads invoices, checks tax ID, VAT, totals and duplicates, and builds the purchase VAT ledger. |
+| [Vigía](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-vigia) | Data-quality gate: scores every batch, shows the bad rows and alerts when a batch looks different. |
+<!--FLAGSHIP:END-->
 
 ## Delivered to clients
 
