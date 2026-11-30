@@ -2,48 +2,73 @@
 
 # Julio Mariano Campuzano
 
-**Data Analyst & Automation Specialist · n8n · Python · SQL · Power BI**<br>
+**Data Analyst, Automation & Full-Stack Builder · Python · SQL · Power BI · n8n · JS/TS · AI Workflows**<br>
 **Martillero y Corredor Público Inmobiliario (Real Estate Broker)**
 
-I take manual work that eats hours every week and turn it into data and workflows that run on their own.
+I take manual work that eats hours every week and turn it into data pipelines, automations and web tools that run on their own.
 
 Italy · Argentina (Open to remote) · Argentine & Italian (EU) citizen · ES · EN · IT
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-61_projects_with_demo-6A3DF0?style=for-the-badge)](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-juliomcampuzano-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juliomcampuzano)
 [![Apify](https://img.shields.io/badge/Apify-juliomcampuzano-246DFF?style=for-the-badge)](https://apify.com/juliomcampuzano)
+[![Email](https://img.shields.io/badge/Email-Contact-1F2937?style=for-the-badge&logo=gmail&logoColor=white)](mailto:juliomarianocampuzano@gmail.com)
 
 </div>
 
 ---
 
 <!--OPEN-TO-WORK:START-->
-> **Open to work · Abierto a propuestas.** I'm looking for a role where I can automate real processes and apply AI with proper controls: automation, data and AI-assisted tooling. Italy / Argentina, remote friendly. Message me on [LinkedIn](https://www.linkedin.com/in/juliomcampuzano) or by [email](mailto:juliomarianocampuzano@gmail.com).
+> **Open to work · Abierto a propuestas.** Looking for roles in Data Analysis, Process Automation, AI Workflows or Full-Stack internal tooling. Italy / Argentina, EU work-authorized, remote friendly. Message me on [LinkedIn](https://www.linkedin.com/in/juliomcampuzano) or by [email](mailto:juliomarianocampuzano@gmail.com).
 <!--OPEN-TO-WORK:END-->
 
 ## About me
 
-I spent 8 years checking public spending at the Tribunal de Cuentas de Misiones and many years doing the books at my family's accounting firm. That's where I learned to look for the error in every spreadsheet.
+I spent 8 years auditing public spending at the Tribunal de Cuentas de Misiones and many years doing the books at my family's accounting firm. That's where I learned to spot the error in every spreadsheet.
 
-Today I use that same eye to build automations and data tools. I start from the real problem of the business, map the process, automate the repetitive part and check that the numbers add up.
+Today I use that same eye to build automations, data tools and production web apps. I start from the real bottleneck of the business, map the process, automate the repetitive part and make sure the numbers add up.
 
-I'm also a **Martillero y Corredor Público e Inmobiliario** (Auctioneer & Real Estate Broker, Universidad Siglo 21, GPA 9.32/10). So I know real estate, accounting and public administration from the inside, not only the code. That helps a lot when a client explains their process to me.
+I'm also a **Martillero y Corredor Público e Inmobiliario** (Auctioneer & Real Estate Broker, Universidad Siglo 21, GPA 9.32/10), so I know real estate, accounting and public administration from the inside—not just the code.
 
 ## What I build
 
-- **Automations with n8n**: webhooks, REST APIs, JSON, Supabase/PostgreSQL. Stock syncs, data loads, alerts.
-- **AI agents** for WhatsApp and internal tasks, plus AI-written reports with ChatGPT, Claude and local LLMs (Ollama).
-- **ETL and data validation**: I clean messy files, separate the bad records and leave the data ready to use.
-- **Dashboards and reports** in Power BI (DAX), Excel and Google Sheets, with clear KPIs.
-- **Web scraping and data tools** on Apify, built on public and open data.
-- **Websites and apps for businesses**, mobile first: catalogs, online booking, admin panels.
+- **Process automation (n8n & APIs):** webhooks, REST APIs, JSON, Supabase/PostgreSQL, catalog & stock syncs, scheduled pipelines and alerts.
+- **Practical AI workflows:** WhatsApp and internal assistants, structured reports and document checks with Claude, OpenAI, Ollama (local LLMs) and in-browser ONNX models.
+- **ETL, SQL & BI:** messy CSV/Excel cleaning, validation gates, star schemas and dashboards in Power BI (DAX), SQL, Python and Google Sheets.
+- **Production web tools & admin panels:** mobile-first catalogs, self-service panels, serverless backends (Netlify Functions, Cloudflare Pages) and browser media tooling.
+- **Data collection:** public-data scrapers and actors on Apify.
 
 ## Real results
 
-- **Tribunal de Cuentas de Misiones** (Prosecutor's Assistant, Audit & Data Analysis, 2014-2022): I reviewed 200+ accounting submissions per month and used SQL to catch errors in the ministries' monthly expense reports. Many of them were corrected. My review method was adopted by colleagues and cut review time. I also built 2 tracking dashboards in Excel and Google Sheets.
-- **New Line, Italy** (Logistics Data Analyst, 2023-2024): I analyzed purchases, best sellers and stockouts. Management bought more of what sold and less of what didn't, and sales went up.
-- **Casa Amin, Paraguay** (freelance, 2024-present): I built an n8n workflow that keeps stock and products in sync with Supabase for a catalog of 3,400+ products, and automated the product photo downloads to complete the catalog.
-- **Family accounting firm**: purchase and expense invoices, accruals, bank and credit card reconciliations. I built *Desglosador Contable*, a tool to break down accounting entries.
+- **Tribunal de Cuentas de Misiones** *(Prosecutor's Assistant, Audit & Data Analysis, 2014–2022):* Audited 200+ public accounting submissions per month and used SQL to catch errors in monthly ministry expense reports. Built tracking dashboards in Excel and Google Sheets; my review workflow was adopted by colleagues and cut review time.
+- **New Line, Italy** *(Logistics Data Analyst, 2023–2024):* Analyzed purchasing, top sellers and stockouts so management reallocated buying toward high-turnover inventory and increased sales.
+- **Casa Amin, Paraguay** *(Freelance, 2024–present):* Built an n8n + Supabase workflow syncing stock and product data for a 3,400+ SKU electronics catalog, plus automated product photo ingestion.
+- **M3DINA Impresiones, Argentina** *(Freelance, 2025–present):* Built and deployed [med3d.netlify.app](https://med3d.netlify.app)—catalog, admin panel, in-browser WebGL/ONNX photo studio, 1080×1920 WebCodecs MP4 Reel creator, Windows tray auto-uploader and 50 automated tests.
+- **Family accounting firm:** Purchase/expense invoices, accruals, bank & credit card reconciliations. Built *Desglosador Contable* to automate accounting entry breakdowns.
+
+## Delivered to clients
+
+| Project | What it does |
+| --- | --- |
+| [M3DINA Impresiones](https://med3d.netlify.app) · [case study](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/en/projects/m3dina.html) | Live 3D printing store & `/admin` panel: in-browser AI background removal & WebGL photo editor (ONNX Runtime / WebGPU), 9:16 WebCodecs MP4 Reel studio, Windows auto-uploader, Netlify Functions & Blobs. |
+| [Casa Amin](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/en/projects/casa-amin.html) | Digital catalog for an electronics store with 3,400+ products, search and quotes. Stock synced with n8n + Supabase. |
+| [Billing Dashboard](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/en/projects/dashboard-facturacion.html) | Billing and KPI dashboard for an accounting firm. |
+| [Habib's](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/en/projects/habibs.html) | Restaurant website and in-store self-service kiosk. |
+| [Hotel 1609](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/en/projects/hotel1609.html) | Hotel website with room inquiries and direct booking flow. |
+
+## Open-source repositories
+
+Code you can inspect directly on GitHub:
+
+| Repository | What it does | Stack |
+| --- | --- | --- |
+| [kestrel-showcase](https://github.com/juliomarianocampuzano-git/kestrel-showcase) · [live](https://kestrel-showcase.pages.dev) | Interactive AI governance workspace demo (AI Act + GDPR evidence tracking, fictional dataset). | TypeScript, Next.js, Cloudflare Pages |
+| [busqueda-laboral](https://github.com/juliomarianocampuzano-git/busqueda-laboral) | Scores a CV against RemoteOK job postings (TF-IDF) and tracks applications with CSV export. | Python, Flask, scikit-learn, SQLite |
+| [registro-gastos](https://github.com/juliomarianocampuzano-git/registro-gastos) | Mobile-friendly household expense tracker and bill splitter with category totals and CSV export. | Python, Flask, JavaScript, SQLite |
+| [reportes-csv](https://github.com/juliomarianocampuzano-git/reportes-csv) | Validates CSV files, computes category/vendor/monthly SQL totals and generates clean HTML reports. | Python, SQLite, HTML |
+| [pendientes](https://github.com/juliomarianocampuzano-git/pendientes) | Terminal task manager with due dates, overdue tracking, rescheduling and mobile/print HTML export. | Python CLI, JSON, HTML |
+| [ai-cyberguard-pro](https://github.com/juliomarianocampuzano-git/ai-cyberguard-pro) | Showcase of a network anomaly detector that learns baseline traffic and flags sustained anomalies. | Python, Machine Learning |
+| [Portfolio](https://github.com/juliomarianocampuzano-git/Portfolio-Julio-Mariano-Campuzano) · [live](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/) | Source code for my multilingual portfolio (61 interactive demos and 20 mobile-first business sites). | HTML, CSS, JavaScript, GitHub Pages |
 
 <!--FLAGSHIP:START-->
 ### Flagship projects (video walkthroughs)
@@ -60,31 +85,17 @@ Automation and AI tools that already work. Each one has a short video; the code 
 | [Vigía](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-vigia) | Data-quality gate: scores every batch, shows the bad rows and alerts when a batch looks different. |
 <!--FLAGSHIP:END-->
 
-## Delivered to clients
-
-| Project | What it does |
-| --- | --- |
-| [Casa Amin](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/en/projects/casa-amin.html) | Digital catalog for an electronics store with 3,400+ products, search and quotes. Stock synced with n8n + Supabase. |
-| [Billing Dashboard](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/en/projects/dashboard-facturacion.html) | Billing dashboard for an accounting firm. |
-| [Habib's](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/en/projects/habibs.html) | Restaurant website and in-store self-service kiosk. |
-| [Hotel 1609](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/en/projects/hotel1609.html) | Hotel website with inquiries and bookings. |
-| [M3Dina](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/en/projects/m3dina.html) | 3D printing website for products, inquiries and orders. |
-
-## Featured projects
+## Selected data & AI systems
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [DataFlow](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/en/projects/dataflow.html) | Validates a 1,500-row, 17-column CSV, separates rejected records, calculates KPIs and writes a report with a local LLM. | n8n, JavaScript, Docker, Ollama |
-| [Power BI Prep](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/en/projects/powerbi.html) | Puts mixed files together into star schemas with DAX measures, ready for Power BI. | Python, pandas, Streamlit, Power BI |
-| [ZEIN](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/en/projects/zein.html) | Breaks down accounting entries and makes reconciliations easier. | Accounting, data |
-| [KnowBase](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/en/projects/knowbase.html) | Search and chat over documents, with references to the sources (RAG). | LLMs, RAG |
-| [reportes-csv](https://github.com/juliomarianocampuzano-git/reportes-csv) | Checks a CSV, totals by category with SQL and builds an HTML report. For invoices, also by supplier and by month. | Python, SQLite |
-| [busqueda-laboral](https://github.com/juliomarianocampuzano-git/busqueda-laboral) | Matches a CV against RemoteOK job posts and tracks each application, with CSV export. | Python, Flask, scikit-learn, REST API |
-| [registro-gastos](https://github.com/juliomarianocampuzano-git/registro-gastos) | Household expenses by category and month, with bill splitting and CSV export. Works on the phone. | Python, Flask, SQLite |
-| [Habitar](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/sitios/habitar-propiedades/) | Real estate demo site: listings with filters and an installment calculator. | HTML, JavaScript |
-| [Kestrel](https://kestrel-showcase.pages.dev) | Public demo of an AI governance workspace (AI Act + GDPR evidence), fictional data. | Next.js, TypeScript |
+| [DataFlow](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/en/projects/dataflow.html) | Validates a 1,500-row, 17-column CSV, isolates rejected records, computes KPIs and writes a report with a local LLM. | n8n, JavaScript, Docker, Ollama |
+| [Power BI Prep](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/en/projects/powerbi.html) | Combines messy source files into star schemas with DAX measures, ready for Power BI. | Python, pandas, Streamlit, Power BI |
+| [KnowBase](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/en/projects/knowbase.html) | Document search and Q&A with source citations (RAG). | LLMs, RAG |
+| [Habitar](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/sitios/habitar-propiedades/) | Real estate demo site with property filters and an installment calculator. | HTML, JavaScript |
 
-### New: business tools and demos (with video)
+<details>
+<summary><strong>More working business demos (17 tools with video walkthroughs)</strong></summary>
 
 Working demos with sample data. Each card has a video walkthrough; the code stays private.
 
@@ -100,7 +111,7 @@ Working demos with sample data. Each card has a video walkthrough; the code stay
 | [Mesa de Ayuda](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-mesa-de-ayuda) | Help desk with tickets, response-time targets and a knowledge base. |
 | [Planificación de Labores](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-planificacion-de-labores) | Digital field notebook: tasks per plot, inputs and cost per hectare. |
 | [Seguimiento de Operaciones](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-seguimiento-de-operaciones) | Document control for real estate sales and rentals, from booking to signing. |
-| [AI GoldRush Builder](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-ai-goldrush-builder) | Pick an industry and a problem; it drafts the full commercial proposal: AI instructions, prototype, pricing and automation flow. |
+| [AI GoldRush Builder](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-ai-goldrush-builder) | Pick an industry and a problem; drafts a full commercial proposal, prototype, pricing and automation flow. |
 | [Cimbra](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-cimbra) | Turns raw notes into a report, quote, pipeline or matrix you can review, copy or print. |
 | [Lead qualifier for coaches](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-calificador-de-leads) | Scores each application in seconds and routes it to the right next step (demo). |
 | [Hotel content approval room](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-sala-de-prensa-hotelera) | Brand traffic light plus one-click approval by email for hotel groups (demo). |
@@ -108,25 +119,27 @@ Working demos with sample data. Each card has a video walkthrough; the code stay
 | [AI glossary for clinics](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-glosario-clinica) | Interactive glossary of 35 AI terms explained for a clinic (demo). |
 | [Message reviewer](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/#p-revisor-de-mensajes) | Checks an outreach message before sending: generic wording, overpromising, channel rules (demo). |
 
-More: [61 projects with demo](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/en/) and [20 business websites, one per industry](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/sitios/). The code of my site is in [Portfolio](https://github.com/juliomarianocampuzano-git/Portfolio-Julio-Mariano-Campuzano).
+</details>
+
+More: [61 projects with demo](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/en/) · [20 business websites, one per industry](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/portfolio/sitios/).
 
 ## Skills
 
-**Roles:** Data Analyst · Automation Specialist · AI Automation · Operations Analyst · Business Analyst
+**Target roles:** Data Analyst · Automation Specialist · AI Automation · Operations / Business Analyst · Internal Tools Builder
 
-**Data & BI:** SQL, PostgreSQL, Python (pandas), Power BI, DAX, Excel (pivot tables, XLOOKUP), Google Sheets, ETL, data validation, data cleaning, dashboards, KPI tracking, reporting
+**Data & BI:** SQL, PostgreSQL, SQLite, Python (pandas, scikit-learn), Power BI, DAX, Excel (pivot tables, XLOOKUP), Google Sheets, ETL, data validation, data cleaning, KPI dashboards, reporting
 
-**Automation & AI:** n8n, Supabase, REST API, webhooks, JSON, AI agents, WhatsApp AI agents, ChatGPT, Claude, Ollama (local LLMs), RAG, web scraping, Apify, Docker
+**Automation & AI:** n8n, Supabase, REST APIs, webhooks, JSON, AI agents, WhatsApp bots, Claude, OpenAI, Ollama (local LLMs), RAG, ONNX Runtime Web, web scraping, Apify, Docker
 
-**Web:** JavaScript, HTML/CSS, React, Flask, FastAPI, Cloudflare, Git
+**Web & Engineering:** JavaScript, TypeScript, Next.js, React, Node.js, HTML/CSS, Flask, FastAPI, WebGL, WebCodecs, Netlify Functions & Blobs, Cloudflare Pages, PowerShell, automated testing, Git
 
-**Business:** real estate, accounting, bank reconciliations, invoices and accruals, expense audit, process mapping, requirements gathering, documentation, workflow testing
+**Domain:** real estate, accounting, bank reconciliations, invoices and accruals, public expense audit, process mapping, requirements gathering, QA & workflow testing
 
 ## Education
 
-- Martillero y Corredor Público e Inmobiliario (Auctioneer & Real Estate Broker), Universidad Siglo 21. GPA 9.32/10
-- Public Accounting, 2 years completed, Universidad Gastón Dachary
-- Artificial Intelligence Engineering, in progress
+- Martillero y Corredor Público e Inmobiliario (Auctioneer & Real Estate Broker), Universidad Siglo 21 — GPA 9.32/10
+- Public Accounting (2 years completed), Universidad Gastón Dachary
+- Artificial Intelligence Engineering (in progress)
 - Coderhouse: Data Analyst · AI Automation · Growth Marketing · Data Science (in progress)
 
 ## Languages
@@ -135,12 +148,12 @@ Spanish (native) · English (B2, professional) · Italian (B1)
 
 ## Contact
 
-Got a process that takes you hours every week? Tell me about it and I'll tell you how I'd automate it.
+Got a process that eats hours every week? Tell me about it and I'll tell you how I'd automate it.
 
 [juliomarianocampuzano@gmail.com](mailto:juliomarianocampuzano@gmail.com) · [WhatsApp](https://wa.me/5493764148342) · [Portfolio](https://juliomarianocampuzano-git.github.io/Portfolio-Julio-Mariano-Campuzano/) · [LinkedIn](https://www.linkedin.com/in/juliomcampuzano) · [Apify](https://apify.com/juliomcampuzano)
 
 ---
 
-**En español:** Soy analista de datos y armo automatizaciones con n8n, Python, SQL y Power BI. Además soy Martillero y Corredor Público Inmobiliario y vengo de 8 años en el Tribunal de Cuentas de Misiones y del estudio contable de mi familia. Si tenés un proceso que te come horas, escribime por [LinkedIn](https://www.linkedin.com/in/juliomcampuzano).
+**En español:** Soy analista de datos y armo automatizaciones, tableros y herramientas web con Python, SQL, Power BI, n8n y JavaScript/TypeScript. Además soy Martillero y Corredor Público Inmobiliario y vengo de 8 años en el Tribunal de Cuentas de Misiones y del estudio contable de mi familia. Si tenés un proceso que te come horas, escribime por [LinkedIn](https://www.linkedin.com/in/juliomcampuzano).
 
-**In italiano:** Sono analista di dati e creo automazioni con n8n, Python, SQL e Power BI. Cittadino italiano e argentino, disponibile per lavoro da remoto.
+**In italiano:** Sono analista di dati e sviluppo automazioni e strumenti web con Python, SQL, Power BI, n8n e JavaScript/TypeScript. Cittadino italiano e argentino, disponibile per lavoro da remoto.
